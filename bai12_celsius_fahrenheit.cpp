@@ -1,4 +1,4 @@
-// Le Duc Anh - MSV 2071020017
+// Tran Van Anh Ngoc - MSV 2071020143
 // Bai 12: Chuyen doi giua Celsius va Fahrenheit
 #include <iostream>
 #include <iomanip>
