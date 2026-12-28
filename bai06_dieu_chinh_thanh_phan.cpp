@@ -1,4 +1,4 @@
-// Le Duc Anh - MSV 2071020017
+// Tran Van Anh Ngoc - MSV 2071020143
 // Bai 6: Dieu chinh thanh phan lam banh
 #include <iostream>
 #include <iomanip>
